@@ -688,10 +688,29 @@
         '</section>';
     }).join('');
 
+    var linksHtml = '';
+    if (g.links && g.links.length) {
+      var linkItems = g.links.map(function (l) {
+        if (!l || !l.url) return '';
+        var site = l.site
+          ? '<span class="guide-link-site">' + esc(l.site) + '</span>'
+          : '';
+        return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+          esc(l.title || l.url) + '</a>' + site + '</li>';
+      }).join('');
+      if (linkItems) {
+        linksHtml = '<section class="guide-block guide-links-block">' +
+          '<h3>Статьи об этом месте</h3>' +
+          '<ul class="guide-links">' + linkItems + '</ul>' +
+          '</section>';
+      }
+    }
+
     return '<section class="guide">' +
       '<h3 class="guide-title">Гид по месту</h3>' +
       (g.intro ? '<p class="guide-intro">' + esc(g.intro) + '</p>' : '') +
       blocksHtml +
+      linksHtml +
       '</section>';
   }
 

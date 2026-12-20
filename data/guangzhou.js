@@ -85,6 +85,23 @@
               title: 'Совет по осмотру',
               text: 'Начните с главного двора и зала Цзюйсяньтан, затем обойдите боковые галереи и лишний раз посмотрите на крыши: там меньше людей и лучше виден декор. В будни до 11:00 почти нет групп; фотосъёмка обычно разрешена без вспышки.'
             }
+          ],
+          links: [
+            {
+              title: 'Chen Clan Ancestral Hall',
+              site: 'Wikipedia (EN)',
+              url: 'https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall'
+            },
+            {
+              title: 'Ancestral Temple of the Chen Family (Chen Clan Academy)',
+              site: 'TravelChinaGuide',
+              url: 'https://www.travelchinaguide.com/attraction/guangdong/guangzhou/chen_family.htm'
+            },
+            {
+              title: 'Chen Clan Ancestral Hall Guangzhou: Opening Hours, Tickets & Visitor Guide',
+              site: 'IntoTravelChina',
+              url: 'https://intotravelchina.com/travel-guide/chen-clan-ancestral-hall-guangzhou-opening-hours-visiting-tips-guide.html'
+            }
           ]
         }
       },
