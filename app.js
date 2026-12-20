@@ -548,11 +548,24 @@
     }).join('');
   }
 
+  function guideText(place) {
+    var g = place.guide;
+    if (!g) return '';
+    var parts = [g.intro || ''];
+    (g.blocks || []).forEach(function (b) {
+      if (b && b.title) parts.push(b.title);
+      if (b && b.text) parts.push(b.text);
+      if (b && b.caption) parts.push(b.caption);
+    });
+    return parts.join(' ');
+  }
+
   function haystack(place) {
     var cat = CATS[place.cat];
     return normalize([
       place.name, place.en, place.zh, place.area, place.desc,
-      place.address, place.hours, place.cuisine, cat ? cat.label : ''
+      place.address, place.hours, place.cuisine, guideText(place),
+      cat ? cat.label : ''
     ].join(' '));
   }
 
@@ -654,6 +667,34 @@
       '<div><b>' + label + '</b><span>' + valueHtml + '</span></div></div>';
   }
 
+  function renderGuide(place) {
+    var g = place.guide;
+    if (!g || (!g.intro && !(g.blocks && g.blocks.length))) return '';
+
+    var blocksHtml = (g.blocks || []).map(function (b) {
+      if (!b) return '';
+      var photoHtml = b.photo
+        ? '<figure class="guide-photo">' +
+            '<img src="' + esc(b.photo) + '" alt="' +
+              esc(b.caption || b.title || place.name) + '" loading="lazy" ' +
+              'referrerpolicy="no-referrer" onerror="this.parentNode.remove()">' +
+            (b.caption ? '<figcaption>' + esc(b.caption) + '</figcaption>' : '') +
+          '</figure>'
+        : '';
+      return '<section class="guide-block">' +
+        (b.title ? '<h3>' + esc(b.title) + '</h3>' : '') +
+        photoHtml +
+        (b.text ? '<p>' + esc(b.text) + '</p>' : '') +
+        '</section>';
+    }).join('');
+
+    return '<section class="guide">' +
+      '<h3 class="guide-title">Гид по месту</h3>' +
+      (g.intro ? '<p class="guide-intro">' + esc(g.intro) + '</p>' : '') +
+      blocksHtml +
+      '</section>';
+  }
+
   function renderCard(place) {
     var cat = CATS[place.cat] || { color: '#94a3b8', label: '' };
     var prio = PRIOS[place.prio] || { label: '' };
@@ -704,6 +745,8 @@
       ? fact(ICONS.locate, 'От вас', '<span id="geo-dist-value">' + esc(fmtDistance(place)) + '</span>')
       : '';
 
+    var guideHtml = renderGuide(place);
+
     el.sheetInner.innerHTML =
       '<button type="button" class="sheet-close" data-close aria-label="Закрыть карточку">×</button>' +
       '<div class="place-card">' +
@@ -734,6 +777,7 @@
             fact(ICONS.clock, 'Сколько времени', esc(place.time)) +
             fact(ICONS.bulb, 'Совет', place.tip ? '<span class="tip">' + esc(place.tip) + '</span>' : '') +
           '</div>' +
+          guideHtml +
           '<div class="card-actions">' +
             '<a class="btn btn-primary" href="' + dirUrl + '" target="_blank" rel="noopener">' +
               ICONS.route + '<span>Маршрут</span></a>' +
