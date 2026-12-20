@@ -1,0 +1,9 @@
+# кэш сборки (Leaflet, фото, cloudflared) — не нужен в репозитории
+.cache/
+
+# собранные однофайловые версии — артефакты build-single.ps1
+travel-map.html
+travel-map-offline.html
+
+# служебные логи
+*.log
