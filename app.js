@@ -503,8 +503,12 @@
 
   /* ---------- Легенда ---------- */
 
+  function hasPlacesInCat(key) {
+    return PLACES.some(function (p) { return p.cat === key; });
+  }
+
   function buildLegend() {
-    var catsHtml = Object.keys(CATS).map(function (key) {
+    var catsHtml = Object.keys(CATS).filter(hasPlacesInCat).map(function (key) {
       var cat = CATS[key];
       var count = PLACES.filter(function (p) { return p.cat === key; }).length;
       return '<li><span class="legend-dot" style="--c:' + cat.color + '"></span>' +
@@ -528,7 +532,7 @@
   /* ---------- Фильтры ---------- */
 
   function buildFilters() {
-    el.catFilters.innerHTML = Object.keys(CATS).map(function (key) {
+    el.catFilters.innerHTML = Object.keys(CATS).filter(hasPlacesInCat).map(function (key) {
       var cat = CATS[key];
       var count = PLACES.filter(function (p) { return p.cat === key; }).length;
       return '<button type="button" class="chip" data-cat="' + key + '" ' +
@@ -1009,7 +1013,7 @@
 
   function updateCityTexts() {
     var mandatory = PLACES.filter(function (p) { return p.prio === 1; }).length;
-    var catCount = Object.keys(CATS).length;
+    var catCount = Object.keys(CATS).filter(hasPlacesInCat).length;
 
     if (el.brandTitle) el.brandTitle.textContent = city.name + ' · карта поездки';
     el.brandSub.textContent = PLACES.length + ' ' +
