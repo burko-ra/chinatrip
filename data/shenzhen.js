@@ -235,7 +235,12 @@
         time: '2–3 часа',
         tip: 'Совместите с пляжем Цзяочэнвэй в 10 минутах и попробуйте местные морепродукты; в выходные многолюдно — лучше в будни.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%E5%8D%97%E9%97%A8%E4%B8%9C%E8%B7%AF.jpg/960px-%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%E5%8D%97%E9%97%A8%E4%B8%9C%E8%B7%AF.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.4 }
+        rating: { tripcom: 4.6, tripadvisor: 4.4 },
+        guide: {
+          intro: 'Крепость Дапэн (Дапэн Юйчэн) — хорошо сохранившаяся крепость 1394 года на юго-востоке Шэньчжэня, бывший гарнизон, защищавший побережье от пиратов. Каменные улицы, храмы и старые дома в 1,5 часах от центра города.',
+          blocks: [{ title: 'История', text: 'Крепость основали во времена династии Мин для охраны побережья от пиратов; в ней размещался гарнизон. Сохранились городские ворота, стены, родовые храмы и дома военных чиновников.' }, { title: 'Что смотреть', text: 'Южные ворота, улочки с каменными домами, храм полководца, дом-музей и лавочки с местной едой. За стенами — тихий городок и виды на бухту Дапэн.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dapeng_Fortress_3.jpg/1280px-Dapeng_Fortress_3.jpg', caption: 'Улицы крепости Дапэн' }, { title: 'Совет', text: 'Ехать из центра ~1,5 часа: метро до Shuanglong (双龙), затем автобус H92 или такси. В выходные многолюдно — лучше в будни; совместите с пляжем Цзяочэнвэй в 10 минутах.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dapengcheng.JPG/1280px-Dapengcheng.JPG', caption: 'Ворота и стены Дапэн' }],
+          links: [{ title: 'Дапэн (Шэньчжэнь)', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Дапэн_(Шэньчжэнь)' }]
+        }
       },
       {
         id: 'nantou-ancient-city',
@@ -255,7 +260,12 @@
         time: '1,5–2 часа',
         tip: 'Загляните в музей Наньтоу и перекусите в местных кафе; вечером включают подсветку ворот.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A82022.jpg/960px-%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A82022.jpg',
-        rating: { tripcom: 4.5, tripadvisor: 4.3 }
+        rating: { tripcom: 4.5, tripadvisor: 4.3 },
+        guide: {
+          intro: 'Древний город Наньтоу — старейший жилой квартал Шэньчжэня с 1700-летней историей: восстановленные ворота, старые дома, арт-пространства, кафе и музеи.',
+          blocks: [{ title: 'История', text: 'Наньтоу был административным центром региона ещё при династии Цзинь; здесь сохранились остатки стен и ворот. В 2017–2020-х квартал отреставрировали: появились музей Наньтоу, галереи и дизайнерские кафе в старых домах.' }, { title: 'Что смотреть', text: 'Южные ворота и участок древней стены, экспозицию музея Наньтоу, храм и исторические дома с резными фасадами. Загляните в переулки с граффити и мастерскими.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2022%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E7%89%8C%E5%9D%8A.jpg/1280px-2022%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E7%89%8C%E5%9D%8A.jpg', caption: 'Пайфан у входа в древний город' }, { title: 'Совет', text: 'Метро 1号线, станция Taoyuan (桃园), выход A — 10 минут пешком. Вечером включается подсветка ворот; в выходные многолюдно, лучше утром.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%9F%8E%E5%A2%99%E9%81%97%E5%9D%802.jpg/1280px-%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%9F%8E%E5%A2%99%E9%81%97%E5%9D%802.jpg', caption: 'Остатки городской стены Наньтоу' }],
+          links: [{ title: 'Древний город Наньтоу', site: 'Top China Travel', url: 'https://ru.topchinatravel.com/attractions/nantou-ancient-city.htm' }]
+        }
       },
       {
         id: 'chiwan-left-fort',
@@ -351,7 +361,11 @@
         time: '1,5–2 часа',
         tip: 'Идите в зал «Современный Шэньчжэнь» — он объясняет, как деревня стала мегаполисом за 40 лет.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Building_of_Shenzhen_Museum1.jpg/960px-Building_of_Shenzhen_Museum1.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.5 }
+        rating: { tripcom: 4.6, tripadvisor: 4.5 },
+        guide: {
+          intro: 'Музей Шэньчжэня — главный исторический музей города в комплексе Civic Center: экспозиции о рыбацкой деревне, реформе и жизни Гуандуна. Вход бесплатный.',
+          blocks: [{ title: 'История', text: 'Музей открыт в 1981 году, а современное здание у площади Цивник — с 2005-го. Экспозиция «Древний Шэньчжэнь» рассказывает о поселениях на побережье, а «Современный Шэньчжэнь» — о превращении деревни в мегаполис за 40 лет.' }, { title: 'Что смотреть', text: 'Реконструкция рыбацкой деревни и улиц старого города, зал реформ и модели первых специальных экономических зон; в зале народной культуры — костюмы и предметы быта.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_%E6%B7%B1%E5%9C%B3%E6%B0%91%E4%BF%97%E5%B1%95%E5%BB%B3_Folk_Cuture_Exhibition_Hall_female_woman_villager_in_cotton_clothing_Sept_2017_IX1_hat.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_%E6%B7%B1%E5%9C%B3%E6%B0%91%E4%BF%97%E5%B1%95%E5%BB%B3_Folk_Cuture_Exhibition_Hall_female_woman_villager_in_cotton_clothing_Sept_2017_IX1_hat.jpg', caption: 'Зал народной культуры в Музее Шэньчжэня' }, { title: 'Совет', text: 'Вторник–воскресенье 10:00–18:00, понедельник — выходной. Метро 2号线/4号线, станция Civic Center (市民中心), выход B; заложите 1,5–2 часа.' }]
+        }
       },
       {
         id: 'oct-loft',

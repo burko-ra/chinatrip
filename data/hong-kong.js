@@ -60,7 +60,12 @@
         time: '20–30 минут · идеально вечером',
         tip: 'Садитесь с левого борта по ходу от Tsim Sha Tsui — оттуда открывается лучший вид на небоскрёбы Сентрала.',
         photo: PHOTO + '5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg',
-        rating: { tripcom: 4.5, tripadvisor: 4.5 }
+        rating: { tripcom: 4.5, tripadvisor: 4.5 },
+        guide: {
+          intro: 'Star Ferry — старейшая паромная переправа Гонконга (с 1888 года) между Централом на острове Гонконг и Цим Ша Цуй в Коулуне. Десятиминутная поездка на зелёно-белом двухэтажном пароме — один из лучших аттракционов города за символические деньги.',
+          blocks: [{ title: 'История', text: 'Компания Star Ferry появилась в 1888 году, а её паромы стали символом Гонконга. До открытия метро и тоннелей переправа была главной связью между островом и Коулуном; сегодня это ещё и любимый маршрут туристов.' }, { title: 'Что смотреть', text: 'Садитесь у окна: с верхней палубы открывается панорама небоскрёбов Сентрала и пика Виктория, а по пути встречаются баржи, яхты и другие паромы. На пристанях сохранились старые деревянные скамьи и турникеты.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Star_Ferry_%28Night_Star%29_20180409.jpg/1280px-Star_Ferry_%28Night_Star%29_20180409.jpg', caption: 'Паром Star Ferry «Night Star» на переправе' }, { title: 'Совет', text: 'Платите монетами или картой Octopus на турникете. Лучшее время — закат или вечер: подсветка города и прохлада на воде. Садитесь с левого борта по ходу от Tsim Sha Tsui — оттуда лучше виден Сентрал.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Star_Ferry_crew_using_billhook_to_catch_rope_at_Central_ferry_pier%2C_Hong_Kong.jpg/1280px-Star_Ferry_crew_using_billhook_to_catch_rope_at_Central_ferry_pier%2C_Hong_Kong.jpg', caption: 'Матрос багром подхватывает канат у пирса' }],
+          links: [{ title: 'Паром Star Ferry', site: 'China Trips', url: 'https://chinatrips.ru/hongkong/attraction/star-ferry.html' }]
+        }
       },
       {
         id: 'big-buddha',
@@ -80,7 +85,12 @@
         time: '3–4 часа с дорогой',
         tip: 'Канатная дорога закрывается около 18:00. В выходные берите Crystal Cabin и билеты онлайн, чтобы не стоять в очереди.',
         photo: PHOTO + '2/2c/Tian_Tan_Buddha_2023081302.jpg/960px-Tian_Tan_Buddha_2023081302.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.5 }
+        rating: { tripcom: 4.6, tripadvisor: 4.5 },
+        guide: {
+          intro: 'Большой Будда (Тянь Тань Будда) — бронзовая статуя Будды Шакьямуни высотой 34 метра на острове Лантау, рядом с монастырём По Линь. Одно из главных духовных мест Гонконга.',
+          blocks: [{ title: 'История', text: 'Статую открыли в 1993 году: она обращена лицом к Пекину, а её правая рука поднята в жесте благословения. Комплекс строился на пожертвования буддистов и быстро стал местом паломничества.' }, { title: 'Что смотреть', text: 'К статуе ведут 268 ступеней; у подножия — три статуи бодхисатв, подносящих дары Будде. Рядом монастырь По Линь с храмом Небесного короля и залом реликвий, а под статуей — экспозиция о её создании.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Tian_Tan_Buddha_Face.jpg/1280px-Tian_Tan_Buddha_Face.jpg', caption: 'Лик Большого Будды' }, { title: 'Совет', text: 'Добраться можно по канатной дороге Ngong Ping 360 из Tung Chung (билеты онлайн дешевле) или автобусом 23. Приходите к открытию — меньше групп; на вершине ветрено, возьмите ветровку.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Po_Lin_Big_Buddha.jpg/1280px-Po_Lin_Big_Buddha.jpg', caption: 'Большой Будда над монастырём По Линь' }],
+          links: [{ title: 'Большой Будда (Тяньтань)', site: 'China Trips', url: 'https://chinatrips.ru/hongkong/attraction/tiantan-buddha.html' }, { title: 'Большой Будда в Гонконге', site: 'Wikiway', url: 'https://wikiway.com/hong-kong/bolshoy-budda-v-gonkonge/' }, { title: 'Большой Будда', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Большой_Будда' }]
+        }
       },
       {
         id: 'avenue-of-stars',
@@ -160,7 +170,12 @@
         time: '45–60 минут',
         tip: 'Утром здесь мало туристов и много местных. Вход бесплатный, за гадание и благовония берут отдельно.',
         photo: PHOTO + '2/2e/HK_WongTaiSinTemple.JPG/960px-HK_WongTaiSinTemple.JPG',
-        rating: { tripcom: 4.5, tripadvisor: 4.0 }
+        rating: { tripcom: 4.5, tripadvisor: 4.0 },
+        guide: {
+          intro: 'Храм Вонтайсинь (Сик Сик Юнь) — один из самых посещаемых храмов Гонконга, посвящённый божеству Вонг Тай Сину. Славится гаданиями с бамбуковыми палочками и «садом желаний».',
+          blocks: [{ title: 'История', text: 'Храм основан в 1921 году даосами-практиками; по преданию, сам Вонг Тай Син указал место строительства. Сегодня это действующий даосский комплекс с богато украшенными залами и садом.' }, { title: 'Что смотреть', text: 'Главный зал с золотой статуей божества, зал Трёх святых и «Сад желаний» с прудом и скульптурами. У входа — ряды гадальщиков и продавцов благовоний; внутри можно получить предсказание по бамбуковой палочке.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/HK_Wong_Tai_Sin_Temple_Interior1.jpg/1280px-HK_Wong_Tai_Sin_Temple_Interior1.jpg', caption: 'Интерьер храма Вонтайсинь' }, { title: 'Совет', text: 'Вход бесплатный; приходите утром в будни — меньше очередей. Метро до станции Wong Tai Sin (黄大仙), выход B2; рядом торговый центр и парк.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HK_Good_Wish_Garden.jpg/1280px-HK_Good_Wish_Garden.jpg', caption: 'Сад желаний при храме' }],
+          links: [{ title: 'Храм Вонтайсинь', site: 'China Trips', url: 'https://chinatrips.ru/hongkong/attraction/wong-tai-sin-temple.html' }, { title: 'Вонтайсинь (район Гонконга)', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Вонтайсинь' }]
+        }
       },
       {
         id: 'man-mo',
@@ -180,7 +195,12 @@
         time: '20–30 минут',
         tip: 'Внутри дым и полумрак — берите камеру с хорошей светосилой. Дальше по Hollywood Road идут антикварные лавки и галереи.',
         photo: PHOTO + 'e/ee/Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg/960px-Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg',
-        rating: { tripcom: 4.4, tripadvisor: 4.0 }
+        rating: { tripcom: 4.4, tripadvisor: 4.0 },
+        guide: {
+          intro: 'Храм Ман Мо («храм Вэнь и У») — старейший храм Гонконга, посвящённый двум божествам: Вэнь Чану (покровитель литературы) и Гуань Юю (бог войны и защитник торговцев).',
+          blocks: [{ title: 'История', text: 'Построен в 1847 году на Голливуд-роуд в районе Сёнвань; с самого начала служил местом клятв и разрешения споров. В 1909 году статуи божеств внесли в официальный реестр, а храм стал центром китайской общины.' }, { title: 'Что смотреть', text: 'Внутри — резные деревянные алтари, спиральные благовония под потолком и старинные колокола. В боковых залах — фигуры божеств и нефритовые печати; воздух пропитан ладаном.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg/1280px-Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg', caption: 'Храм Ман Мо на Голливуд-роуд' }, { title: 'Совет', text: 'Вход бесплатный; рядом антикварные лавки. Удобно совместить с прогулкой по Голливуд-роуд и Центральскому эскалатору; приходите утром в будни.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/HK_Sheung_Wan_Hollywood_Road_Man_Mo_Temple_on_Rainy_day.JPG/1280px-HK_Sheung_Wan_Hollywood_Road_Man_Mo_Temple_on_Rainy_day.JPG', caption: 'Храм в дождливый день на Голливуд-роуд' }],
+          links: [{ title: 'Храм Ман Мо', site: 'China Trips', url: 'https://chinatrips.ru/hongkong/attraction/hong-kong-man-mo-temple.html' }, { title: 'Храм Маньмоу', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Храм_Маньмоу' }]
+        }
       },
       {
         id: 'm-plus',

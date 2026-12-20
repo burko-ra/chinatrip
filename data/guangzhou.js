@@ -123,7 +123,12 @@
         time: '1–2 часа',
         tip: 'Загляните в кафе на набережной; вечером подсветка зданий особенно красива.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/ShamianIsland.JPG/960px-ShamianIsland.JPG',
-        rating: { tripcom: 4.6, tripadvisor: 4.5 }
+        rating: { tripcom: 4.6, tripadvisor: 4.5 },
+        guide: {
+          intro: 'Остров Шамянь — бывшая европейская концессия в Гуанчжоу: тихие бульвары, колониальные виллы XIX века, готическая часовня и уличные скульптуры. Одно из самых спокойных мест города для прогулки у воды.',
+          blocks: [{ title: 'История', text: 'После Второй опиумной войны, в 1859–1861 годах, здесь возникли британская и французская концессии; на острове появились банки, консульства и церкви. С 1996 года Шамянь — охраняемый архитектурный ансамбль.' }, { title: 'Что смотреть', text: 'Бульвар с виллами в стилях неоклассики, барокко и колониального модерна, часовня Богоматери Лурдской и старые дипломатические здания. На набережной — вид на Жемчужную реку и скульптуры у кафе.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ShaMianBuildings.JPG/1280px-ShaMianBuildings.JPG', caption: 'Колониальные здания на острове Шамянь' }, { title: 'Совет', text: 'Приходите утром или на закате: днём жарко, а тени от деревьев спасают. От метро Huangsha (~10 минут пешком); загляните в кафе на бульваре — дороговато, но атмосфера того стоит.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shamian_Island_by_Lai_Afong%2C_1870.jpg/1280px-Shamian_Island_by_Lai_Afong%2C_1870.jpg', caption: 'Шамянь на старинной фотографии 1870 года' }],
+          links: [{ title: 'Остров Шамянь', site: 'Tonkosti.ru', url: 'https://tonkosti.ru/Остров_Шамянь' }, { title: 'Остров Шамянь', site: 'Top China Travel', url: 'https://ru.topchinatravel.com/attractions/shamian-island.htm' }, { title: 'Остров Шамянь', site: 'China Trips', url: 'https://chinatrips.ru/guangzhou/attraction/shamian.html' }]
+        }
       },
       {
         id: 'sun-yat-sen-memorial-hall',
@@ -143,7 +148,12 @@
         time: '1 час',
         tip: 'Осмотрите зал и снаружи, и внутри; рядом большой парк и памятник Сунь Ятсену.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sun_Yat-sen_Memorial_Hall_Guangzhou.jpg/960px-Sun_Yat-sen_Memorial_Hall_Guangzhou.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.5 }
+        rating: { tripcom: 4.6, tripadvisor: 4.5 },
+        guide: {
+          intro: 'Мемориальный зал Сунь Ятсена — восьмиугольное здание 1931 года на месте бывшей президентской резиденции, посвящённое «отцу китайской нации». Символ Гуанчжоу и образец китайского зодчества XX века.',
+          blocks: [{ title: 'История', text: 'Зал возвели в память Сунь Ятсена на средства жителей Гуанчжоу и зарубежных китайцев; архитектор Люй Яньжи создал конструкцию с огромным куполом без внутренних колонн. Сегодня здесь проходят концерты и церемонии.' }, { title: 'Что смотреть', text: 'Синяя черепица и восьмиугольный зал с балконом, бронзовая статуя Сунь Ятсена перед входом, экспозиция о его жизни. Вокруг — парк с вековыми деревьями и видами на город.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Guangzhou_Yuexiu_Zhongshan_Jinian_Tang_2024-09-19_14.55.41.jpg/1280px-Guangzhou_Yuexiu_Zhongshan_Jinian_Tang_2024-09-19_14.55.41.jpg', caption: 'Мемориальный зал Сунь Ятсена' }, { title: 'Совет', text: 'Зал открыт ежедневно, парк бесплатный. Удобно совместить с парком Юэсю и храмом Шести баньянов — они рядом. Метро 2号线, станция Sun Yat-sen Memorial Hall (纪念堂).', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Guangzhou_Zhongshan_Jinian_Tang_2012.11.16_16-57-02.jpg/1280px-Guangzhou_Zhongshan_Jinian_Tang_2012.11.16_16-57-02.jpg', caption: 'Зал вечером' }],
+          links: [{ title: 'Мемориальный зал Сунь Ятсена', site: 'Top China Travel', url: 'https://ru.topchinatravel.com/attractions/dr-sun-yat-sen-memorial-hall.htm' }, { title: 'Мемориальный зал Сунь Ятсена', site: 'China Trips', url: 'https://chinatrips.ru/guangzhou/attraction/sun-yat-sen-memorial-hall.html' }]
+        }
       },
       {
         id: 'yuexiu-park',
@@ -203,7 +213,12 @@
         time: '30–45 минут',
         tip: 'Вход бесплатный; в шортах и с открытыми плечами могут не пустить — лучше в будни утром.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sacred_Heart_Cathedral_of_Guangzhou_2025.06_02.jpg/960px-Sacred_Heart_Cathedral_of_Guangzhou_2025.06_02.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.4 }
+        rating: { tripcom: 4.6, tripadvisor: 4.4 },
+        guide: {
+          intro: 'Собор Святейшего Сердца Иисуса — неоготический католический храм 1888 года из гранита, известный как «Нотр-Дам Востока» или «Каменный дом». Один из самых красивых храмов Китая.',
+          blocks: [{ title: 'История', text: 'Собор строили более 25 лет по проекту французского архитектора, используя местный гранит; каменные блоки обрабатывались вручную. Освящён в 1888 году; сегодня это действующий кафедральный собор Гуанчжоуской архиепархии.' }, { title: 'Что смотреть', text: 'Две 58-метровые башни-шпиля, стрельчатые арки и витражи; внутри — высокий неф, колонны и готические своды. Обратите внимание на резные двери и статуи у входа.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sacred_Heart_Cathedral_Canton.jpg/1280px-Sacred_Heart_Cathedral_Canton.jpg', caption: 'Собор Святейшего Сердца Иисуса' }, { title: 'Совет', text: 'Вход бесплатный, но в шортах и с открытыми плечами могут не пустить — лучше в будни утром. Метро 2号线, станция Haizhu Square (海珠广场), выход A; рядом набережная Жемчужной реки.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Interior%2C_Sacred_Heart_Cathedral%2C_Guangzhou_20231223.jpg/1280px-Interior%2C_Sacred_Heart_Cathedral%2C_Guangzhou_20231223.jpg', caption: 'Интерьер собора' }],
+          links: [{ title: 'Архиепархия Гуанчжоу (кафедральный собор — её центр)', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Архиепархия_Гуанчжоу' }]
+        }
       },
       {
         id: 'six-banyan-temple',
@@ -223,7 +238,12 @@
         time: '45 минут – 1 час',
         tip: 'Поднимитесь на пагоду — вид на старый город; рядом храм Гуансяо, можно совместить.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%E5%85%AD%E6%A6%95%E5%AF%BA%E5%A1%94%C2%B7%E5%85%AD%E6%A6%95%E5%AF%BA%C2%B7%E5%BB%A3%E5%B7%9E%C2%B7%EF%BC%88%E6%AD%A3%E5%8D%97%E6%96%B9%EF%BC%89.jpg/960px-%E5%85%AD%E6%A6%95%E5%AF%BA%E5%A1%94%C2%B7%E5%85%AD%E6%A6%95%E5%AF%BA%C2%B7%E5%BB%A3%E5%B7%9E%C2%B7%EF%BC%88%E6%AD%A3%E5%8D%97%E6%96%B9%EF%BC%89.jpg',
-        rating: { tripcom: 4.5, tripadvisor: 4.4 }
+        rating: { tripcom: 4.5, tripadvisor: 4.4 },
+        guide: {
+          intro: 'Храм Шести баньянов (Люжунсы) — древний буддийский монастырь VI века с 57-метровой пагодой Хуа Та («Цветочная пагода»). Действующий храм с благовониями, монахами и каллиграфией Су Дунпо.',
+          blocks: [{ title: 'История', text: 'Основан в 537 году; нынешнее название получил при Су Дунпо, увидевшем здесь шесть баньянов. Девтиярусная пагода Хуа Та неоднократно перестраивалась, а внутри храма хранятся бронзовые статуи Будды.' }, { title: 'Что смотреть', text: 'Пагода, зал Святого Будды с огромной бронзовой статуей, сад с баньянами и стелой Су Дунпо. Поднимитесь на смотровую площадку пагоды — оттуда открывается вид на старый город.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Flower_Pagoda_in_Canton.jpg/500px-Flower_Pagoda_in_Canton.jpg', caption: 'Цветочная пагода храма' }, { title: 'Совет', text: 'Вход недорогой; лучше утром — меньше людей. Метро 1号线/2号线, станция Gongyuanqian (公园前); можно совместить с храмом Гуансяо и парком Юэсю.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Temple_of_the_Six_Banyan_Trees_Building.jpg/500px-Temple_of_the_Six_Banyan_Trees_Building.jpg', caption: 'Здания храма Шести баньянов' }],
+          links: [{ title: 'Храм Шести баньянов', site: 'China Trips', url: 'https://chinatrips.ru/guangzhou/attraction/the-temple-of-the-six-banyan.html' }, { title: 'Храм Шести баньяновых деревьев', site: 'Tonkosti.ru', url: 'https://tonkosti.ru/Храм_Шести_баньяновых_деревьев' }]
+        }
       },
       {
         id: 'nanyue-king-museum',
@@ -243,7 +263,12 @@
         time: '1,5 часа',
         tip: 'Возьмите аудиогид; зал гробницы прохладный — пригодится ветровка.',
         photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E5%8D%97%E8%B6%8A%E7%8E%8B%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg/960px-%E5%8D%97%E8%B6%8A%E7%8E%8B%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg',
-        rating: { tripcom: 4.6, tripadvisor: 4.4 }
+        rating: { tripcom: 4.6, tripadvisor: 4.4 },
+        guide: {
+          intro: 'Музей царства Наньюэ — гробница царя Чжао Мо (II век до н. э.), найденная в 1983 году, и крупнейший археологический музей Гуанчжоу. Здесь хранятся нефритовая погребальная одежда, бронза и печати.',
+          blocks: [{ title: 'История', text: 'Гробницу обнаружили при строительстве отеля; она уникальна тем, что была нетронута грабителями. Музей открыт в 1988 году, экспозиция рассказывает о царстве Наньюэ (204–111 годы до н. э.).' }, { title: 'Что смотреть', text: 'Погребальная одежда, сшитая из нефритовых пластин, бронзовая тигровая бирка «Цзе», бронзовые сосуды, печати и оружие; можно спуститься в подземные камеры гробницы.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Si_l%C3%BC_yu_yi.JPG/1280px-Si_l%C3%BC_yu_yi.JPG', caption: 'Нефритовая одежда царя Наньюэ' }, { title: 'Совет', text: 'Возьмите аудиогид; в зале гробницы прохладно — пригодится ветровка. Метро 2号线, станция Yuexiu Park (越秀公园), выход E; билет недорогой, лучше в будний день.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bronze_Tiger_Tally_%22Jie%22_at_Nanyue_King_Museum_02.jpg/1280px-Bronze_Tiger_Tally_%22Jie%22_at_Nanyue_King_Museum_02.jpg', caption: 'Бронзовая тигровая бирка «Цзе»' }],
+          links: [{ title: 'Мавзолей царя Наньюэ', site: 'Tonkosti.ru', url: 'https://tonkosti.ru/Мавзолей_царя_Наньюэ' }, { title: 'Музей мавзолея царя Наньюэ', site: 'China Trips', url: 'https://chinatrips.ru/guangzhou/attraction/western-han-nanyue-king-s-tomb-museum.html' }]
+        }
       },
       {
         id: 'baiyun-mountain',
@@ -378,7 +403,11 @@
         desc: 'Парк-мемориал революционерам 1911 года: каменная пирамида-склеп, арка Свободы, кипарисы и выставка об истории Синьхайской революции.',
         time: '45 минут – 1 час',
         tip: 'Место спокойное и малолюдное — хорошая пауза между музеями; вход бесплатный.',
-        rating: { tripcom: 4.5, tripadvisor: 4.4 }
+        rating: { tripcom: 4.5, tripadvisor: 4.4 },
+        guide: {
+          intro: 'Хуанхуаган — мемориальный парк на месте казни 72 революционеров в 1911 году. Тихий зелёный ансамбль с мавзолеем, стелой Свободы и могилами героев.',
+          blocks: [{ title: 'История', text: 'В апреле 1911 года здесь, у Хуанхуагана, были казнены участники восстания, готовившего революцию против империи Цин. В 1912 году революционное правительство создало мемориал, а в 1918-м его расширили; 72 героя стали символом борьбы за республику.' }, { title: 'Что смотреть', text: 'Каменная стела «Свобода» у главной аллеи, мавзолей с 72 захоронениями, склеп и памятник знаменитому каменному «петуху» — символу пробуждения Китая. Вокруг — кипарисы, цветники и скверы.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%E9%BB%84%E8%8A%B1%E5%B2%97%E4%B8%83%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB%E5%A2%93.jpg/1280px-%E9%BB%84%E8%8A%B1%E5%B2%97%E4%B8%83%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB%E5%A2%93.jpg', caption: 'Мемориал 72 мучеников в Хуанхуагане' }, { title: 'Совет', text: 'Вход свободный; лучше утром — прохладно и тихо. Расположен в 10 минутах ходьбы от парка Юэсю; удобно включить в пеший маршрут по северной части старого города.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%E9%BB%83%E8%8A%B1%E5%B2%A1%E4%B8%83%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB%E5%A2%93%E9%81%93.JPG/1280px-%E9%BB%83%E8%8A%B1%E5%B2%A1%E4%B8%83%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB%E5%A2%93%E9%81%93.JPG', caption: 'Аллея, ведущая к захоронениям' }]
+        }
       },
       {
         id: 'chimelong-safari',
