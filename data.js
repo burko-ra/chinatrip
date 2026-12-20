@@ -28,7 +28,8 @@ window.TRAVEL_DATA = {
     historic: { label: 'Исторические',       color: '#8a5a2b' },
     culture:  { label: 'Культура и события', color: '#dc2626' },
     nature:   { label: 'Природные',          color: '#15803d' },
-    food:     { label: 'Еда',                color: '#b45309' }
+    food:     { label: 'Еда',                color: '#b45309' },
+    street:   { label: 'Улицы и рынки',      color: '#7c3aed' }
   },
 
   priorities: {
