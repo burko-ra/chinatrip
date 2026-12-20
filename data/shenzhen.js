@@ -239,7 +239,7 @@
         guide: {
           intro: 'Крепость Дапэн (Дапэн Юйчэн) — хорошо сохранившаяся крепость 1394 года на юго-востоке Шэньчжэня, бывший гарнизон, защищавший побережье от пиратов. Каменные улицы, храмы и старые дома в 1,5 часах от центра города.',
           blocks: [{ title: 'История', text: 'Крепость основали во времена династии Мин для охраны побережья от пиратов; в ней размещался гарнизон. Сохранились городские ворота, стены, родовые храмы и дома военных чиновников.' }, { title: 'Что смотреть', text: 'Южные ворота, улочки с каменными домами, храм полководца, дом-музей и лавочки с местной едой. За стенами — тихий городок и виды на бухту Дапэн.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dapeng_Fortress_3.jpg/1280px-Dapeng_Fortress_3.jpg', caption: 'Улицы крепости Дапэн' }, { title: 'Совет', text: 'Ехать из центра ~1,5 часа: метро до Shuanglong (双龙), затем автобус H92 или такси. В выходные многолюдно — лучше в будни; совместите с пляжем Цзяочэнвэй в 10 минутах.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dapengcheng.JPG/1280px-Dapengcheng.JPG', caption: 'Ворота и стены Дапэн' }],
-          links: [{ title: 'Дапэн (Шэньчжэнь)', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Дапэн_(Шэньчжэнь)' }]
+          links: [{ title: 'Дапэн (Шэньчжэнь)', site: 'Википедия (RU)', url: 'https://ru.wikipedia.org/wiki/Дапэн_(Шэньчжэнь)' }, { title: 'Dapeng Fortress', site: 'Wikipedia (EN)', url: 'https://en.wikipedia.org/wiki/Dapeng_Fortress' }]
         }
       },
       {
@@ -264,7 +264,7 @@
         guide: {
           intro: 'Древний город Наньтоу — старейший жилой квартал Шэньчжэня с 1700-летней историей: восстановленные ворота, старые дома, арт-пространства, кафе и музеи.',
           blocks: [{ title: 'История', text: 'Наньтоу был административным центром региона ещё при династии Цзинь; здесь сохранились остатки стен и ворот. В 2017–2020-х квартал отреставрировали: появились музей Наньтоу, галереи и дизайнерские кафе в старых домах.' }, { title: 'Что смотреть', text: 'Южные ворота и участок древней стены, экспозицию музея Наньтоу, храм и исторические дома с резными фасадами. Загляните в переулки с граффити и мастерскими.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2022%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E7%89%8C%E5%9D%8A.jpg/1280px-2022%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E7%89%8C%E5%9D%8A.jpg', caption: 'Пайфан у входа в древний город' }, { title: 'Совет', text: 'Метро 1号线, станция Taoyuan (桃园), выход A — 10 минут пешком. Вечером включается подсветка ворот; в выходные многолюдно, лучше утром.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%9F%8E%E5%A2%99%E9%81%97%E5%9D%802.jpg/1280px-%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%9F%8E%E5%A2%99%E9%81%97%E5%9D%802.jpg', caption: 'Остатки городской стены Наньтоу' }],
-          links: [{ title: 'Древний город Наньтоу', site: 'Top China Travel', url: 'https://ru.topchinatravel.com/attractions/nantou-ancient-city.htm' }]
+          links: [{ title: 'Древний город Наньтоу', site: 'Top China Travel', url: 'https://ru.topchinatravel.com/attractions/nantou-ancient-city.htm' }, { title: 'Nantou Ancient City', site: 'Wikipedia (EN)', url: 'https://en.wikipedia.org/wiki/Nantou_Ancient_City' }]
         }
       },
       {

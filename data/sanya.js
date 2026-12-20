@@ -138,7 +138,7 @@
         guide: {
           intro: 'Тянья Хайцзяо («Край света») — скалы с высеченными в XVIII веке иероглифами «Край света» и «Уголок моря» на западном берегу Саньи. Самый известный романтический символ города.',
           blocks: [{ title: 'История', text: 'Надписи на валунах появились при династии Цин: чиновники и поэты закрепили здесь образ «края земли». Ещё в древности это место считалось священным и упоминалось в хрониках.' }, { title: 'Что смотреть', text: 'Валуны «Тянья» и «Хайцзяо», пальмовую аллею и пляж с огромными камнями; по территории ходят электрокары. Вечером здесь красиво на закате, когда море окрашивается в оранжевый.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tianya.jpg/500px-Tianya.jpg', caption: 'Камень «Тянья»' }, { title: 'Совет', text: 'Берите билет с электрокаром до скал (пешком ~2 км под солнцем); лучшие фото — у камня «Тянья» и на закате. Автобусы 16/25/26 или такси ~30 минут из центра.', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Nantianyizhu.jpg/500px-Nantianyizhu.jpg', caption: 'Камень «Наньтянь ичжу»' }],
-          links: [{ title: 'Край света (Тянья Хайцзяо)', site: 'China Trips', url: 'https://chinatrips.ru/sanya/attraction/the-end-of-the-earth.html' }]
+          links: [{ title: 'Край света (Тянья Хайцзяо)', site: 'China Trips', url: 'https://chinatrips.ru/sanya/attraction/the-end-of-the-earth.html' }, { title: 'Tianya Haijiao', site: 'Wikipedia (EN)', url: 'https://en.wikipedia.org/wiki/Tianya_Haijiao' }]
         }
       },
       {
