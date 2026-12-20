@@ -88,19 +88,19 @@
           ],
           links: [
             {
-              title: 'Chen Clan Ancestral Hall',
-              site: 'Wikipedia (EN)',
-              url: 'https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall'
+              title: 'Академия клана Чэнь в Гуанчжоу, или Храм семьи Чэнь',
+              site: 'Top China Travel',
+              url: 'https://ru.topchinatravel.com/attractions/temple-of-chen-family.htm'
             },
             {
-              title: 'Ancestral Temple of the Chen Family (Chen Clan Academy)',
-              site: 'TravelChinaGuide',
-              url: 'https://www.travelchinaguide.com/attraction/guangdong/guangzhou/chen_family.htm'
+              title: 'Родовой храм клана Чэнь',
+              site: 'China Trips',
+              url: 'https://chinatrips.ru/guangzhou/attraction/chen-ancestral-shrine.html'
             },
             {
-              title: 'Chen Clan Ancestral Hall Guangzhou: Opening Hours, Tickets & Visitor Guide',
-              site: 'IntoTravelChina',
-              url: 'https://intotravelchina.com/travel-guide/chen-clan-ancestral-hall-guangzhou-opening-hours-visiting-tips-guide.html'
+              title: 'Храм Предков Семьи Чэнь (Музей Народного Искусства провинции Гуандун)',
+              site: 'ТУРЫ.ru',
+              url: 'https://tury.ru/sight/id/526-hram-predkov-semi-chen-muzey-narodnogo-iskusstva-provincii-guandun-526'
             }
           ]
         }
